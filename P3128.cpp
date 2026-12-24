@@ -97,7 +97,7 @@ int main()
     }
 
     int ans = 0;
-    for(int i = (int)order.size(); i >= 0; i--)
+    for(int i = (int)order.size() - 1; i >= 0; i--)
     {
         int u = order[i];
         ans = max(ans, diff[u]);

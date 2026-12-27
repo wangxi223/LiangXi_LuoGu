@@ -10,7 +10,7 @@
 一次提交只做一件事：
 
 ```bash
-git add P3374.cpp
+git add 0501_FenwickTree_P3374.cpp
 git commit -m "P3374 树状数组：单点加 + 区间和"
 ```
 
@@ -97,7 +97,7 @@ git push                            # 推上去
 回滚三板斧：
 
 ```bash
-git restore P3374.cpp              # 丢掉工作区未提交的改动（危险，不可恢复）
+git restore 0501_FenwickTree_P3374.cpp              # 丢掉工作区未提交的改动（危险，不可恢复）
 git reset --soft HEAD~1            # 撤销最近一次提交，改动留在暂存区
 git revert <commit>                # 已经推上去的提交：造一个「反向提交」来抵消它
 ```
@@ -139,8 +139,8 @@ git revert <commit>                # 已经推上去的提交：造一个「反�
 
 ```
 LiangXi_LuoGu/
-├── P####.cpp          题解（题号命名，一题一文件；多解用 _1 _2 后缀）
-├── README.md          题单与环境说明
+├── 课号_算法_题号.cpp   例 0501_FenwickTree_P3374.cpp，多解保留版本后缀
+├── README.md          课程索引、早期练习、待修题与编译说明
 ├── docs/              文档（本文件、题单索引）
 ├── .github/           Issue / PR 模板
 └── .gitignore         排除 *.exe（编译产物不进仓库）

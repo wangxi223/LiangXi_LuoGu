@@ -45,7 +45,7 @@
 | [0415](https://blog.elysia2233.de5.net/study/lessons/0415-prefix-diff-monotonic-stack.html) | 前缀和、差分与单调栈 | [P2367](0415_DifferenceArray_P2367.cpp)、[P3131](0415_PrefixSum_P3131.cpp)、[P3406](0415_DifferenceArray_P3406.cpp)、[P5788](0415_MonotonicStack_P5788.cpp) |
 | [0416](https://blog.elysia2233.de5.net/study/lessons/0416-hash-table.html) | 哈希表 | [P1102](0416_HashTable_P1102.cpp)、[P1918](0416_HashTable_P1918.cpp)、[P3613](0416_HashTable_P3613.cpp) |
 | [0417](https://blog.elysia2233.de5.net/study/lessons/0417-kmp.html) | KMP 字符串匹配 | [P3375](0417_KMP_P3375.cpp) |
-| [0418](https://blog.elysia2233.de5.net/study/lessons/0418-greedy.html) | 贪心 | [P1095](0418_Greedy_P1095.cpp)、[P1223](0418_Greedy_P1223.cpp)、[P2676](0418_Greedy_P2676.cpp)、[P4885（题号待核）](0418_Greedy_P4885.cpp) |
+| [0418](https://blog.elysia2233.de5.net/study/lessons/0418-greedy.html) | 贪心 | [P1095](0418_Greedy_P1095.cpp)、[P1223](0418_Greedy_P1223.cpp)、[P2676](0418_Greedy_P2676.cpp)、[P4995 · 跳跳！](0418_Greedy_P4995.cpp) |
 | [0419](https://blog.elysia2233.de5.net/study/lessons/0419-dp-linear.html) | 线性 DP 与 LIS | [P1020](0419_LIS_P1020.cpp)、[P1115](0419_LinearDP_P1115.cpp)、[P1216](0419_LinearDP_P1216.cpp)、[P1439](0419_LIS_P1439.cpp) |
 | [0420](https://blog.elysia2233.de5.net/study/lessons/0420-knapsack.html) | 背包 DP | [P1048](0420_Knapsack_P1048.cpp)、[P1049](0420_Knapsack_P1049.cpp)、[P1164](0420_Knapsack_P1164.cpp)、[P1507](0420_Knapsack_P1507.cpp)、[P1616](0420_Knapsack_P1616.cpp)、[P2347](0420_Knapsack_P2347.cpp) |
 | [0421](https://blog.elysia2233.de5.net/study/lessons/0421-interval-tree-dp.html) | 区间 DP 与树形 DP | [P1352](0421_TreeDP_P1352.cpp)、[P1880](0421_IntervalDP_P1880.cpp) |
@@ -64,8 +64,6 @@
 | [0508](https://blog.elysia2233.de5.net/study/lessons/0508-number-theory-ii.html) | 扩展欧几里得与乘法逆元 | [P1082](0508_ExGCD_P1082.cpp)、[P3811](0508_ModInverse_P3811.cpp) |
 | [0509](https://blog.elysia2233.de5.net/study/lessons/0509-dp-optimization.html) | 单调队列、多重背包与状压 DP | [P1725](0509_MonotonicQueue_P1725.cpp)、[P1776 · 二进制拆分](0509_MultipleKnapsack_P1776_1.cpp)、[P1776 · 单调队列](0509_MultipleKnapsack_P1776_2.cpp)、[P1886](0509_MonotonicQueue_P1886.cpp)、[P1896](0509_BitmaskDP_P1896.cpp) |
 | [0510](https://blog.elysia2233.de5.net/study/lessons/0510-lca-tarjan.html) | LCA、树上差分与 Tarjan | [P3128](0510_TreeDiff_P3128.cpp)、[P3379](0510_LCA_P3379.cpp)、[P3387](0510_Tarjan_P3387.cpp) |
-
-> **题号待核**　`0418_Greedy_P4885.cpp` 的解法是排序后交替取最高、最低，和笔记里 P4995「跳跳！」的思路一致。暂时保留文件原题号。
 
 ### 保留原名的 4 份源码
 

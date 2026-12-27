@@ -1,6 +1,6 @@
 # 洛谷刷题记录 · LiangXi_LuoGu
 
-按自学笔记的课号整理 C++17 练习。**102 份源码**中，94 份带有洛谷题号，另有 8 份早期练习。按文件名去重共 89 个题号，包含多种解法、超时版本和待修题。
+按自学笔记的课号整理 C++17 练习。**102 份源码，97 道题**（91 道 P 题、6 道 B 题）。同题的多种写法只计一道，统计包含超时和待修版本。
 
 [自学笔记](https://blog.elysia2233.de5.net/study/) · [刷题清单](https://blog.elysia2233.de5.net/study/reference/problem-list.html) · [算法速查](https://blog.elysia2233.de5.net/study/reference/algorithms-summary.html) · [Git 工作流](docs/git-workflow.md)
 
@@ -8,23 +8,25 @@
 
 - **按题号找**　在本页搜索 `P4779`，或在 GitHub 仓库首页按 `t` 后输入题号。
 - **按课程复习**　下表点课号打开对应笔记，点题号打开源码。比如 `0411_Dijkstra_P4779.cpp` 属于第 0411 课，用 Dijkstra 解 P4779。
-- **比较写法**　同一题的不同实现保留版本后缀。早期练习用 `Luogu01` 等编号，沿用原练习序号。98 份源码已加课号，另有 4 份保留原名，列在索引末尾。
+- **比较写法**　同一题的不同实现保留版本后缀。98 份源码已加课号，另有 4 份保留原名，列在索引末尾。
 
 ## 课程索引
+
+课号指向主笔记，文件名中的算法按实际写法标注。P1059 是 0002 的配套题，代码用 `std::set`，可对照 [0008 关联容器](https://blog.elysia2233.de5.net/study/lessons/0008-stl-algorithms.html)。P1095 先计算闪烁和回蓝能走的距离，再逐秒和跑步方案比较，可结合 [0419 线性 DP](https://blog.elysia2233.de5.net/study/lessons/0419-dp-linear.html) 复习。
 
 ### C++ 基础 · 23 份
 
 | 笔记 | 专题 | 源码 |
 |---|---|---|
-| [0002](https://blog.elysia2233.de5.net/study/lessons/0002-sort-and-string.html) | 排序与去重 | [P1059](0002_Sort_P1059.cpp) |
-| [0003](https://blog.elysia2233.de5.net/study/lessons/0003-variables-branches-functions.html) | 基础输出与分支 | [练习 02](0003_Diamond_Luogu02.cpp)、[练习 03](0003_AbsoluteValue_Luogu03.cpp) |
-| [0004](https://blog.elysia2233.de5.net/study/lessons/0004-loops-and-arrays.html) | 循环与枚举 | [P1008](0004_Enumeration_P1008.cpp)、[练习 04](0004_Fibonacci_Luogu04.cpp) |
+| [0002](https://blog.elysia2233.de5.net/study/lessons/0002-sort-and-string.html) | 排序与去重 | [P1059 · std::set](0002_Set_P1059.cpp) |
+| [0003](https://blog.elysia2233.de5.net/study/lessons/0003-variables-branches-functions.html) | 基础输出与分支 | [B2025 · 输出字符菱形](0003_Diamond_B2025.cpp)、[B2036 · 输出绝对值](0003_AbsoluteValue_B2036.cpp) |
+| [0004](https://blog.elysia2233.de5.net/study/lessons/0004-loops-and-arrays.html) | 循环与枚举 | [P1008](0004_Enumeration_P1008.cpp)、[B2064 · 斐波那契数列](0004_Fibonacci_B2064.cpp) |
 | [0005](https://blog.elysia2233.de5.net/study/lessons/0005-string-and-vector.html) | 字符串、向量与高精度 | [P1009 · Boost](0005_BigInteger_P1009_1.cpp)、[P1009 · 手写](0005_BigInteger_P1009_2_gaojingdu.cpp)、[P1042](0005_String_P1042.cpp)、[P1303](0005_BigInteger_P1303.cpp)、[P1591](0005_BigInteger_P1591.cpp)、[P1781](0005_String_P1781.cpp)、[P5734](0005_String_P5734.cpp) |
-| [0006](https://blog.elysia2233.de5.net/study/lessons/0006-nested-loops.html) | 嵌套循环 | [练习 01](0006_Triangle_Luogu01.cpp)、[练习 06](0006_ToggleLights_Luogu06.cpp) |
+| [0006](https://blog.elysia2233.de5.net/study/lessons/0006-nested-loops.html) | 嵌套循环 | [B2005 · 字符三角形](0006_Triangle_B2005.cpp)、[B2092 · 开关灯（待修）](0006_ToggleLights_B2092.cpp) |
 | [0009](https://blog.elysia2233.de5.net/study/lessons/0009-struct-and-class.html) | 结构体与自定义排序 | [P1068](0009_StructSort_P1068.cpp)、[P1093](0009_StructSort_P1093.cpp)、[P5740](0009_StructSort_P5740.cpp) |
-| [0010](https://blog.elysia2233.de5.net/study/lessons/0010-recursion.html) | 递归与回溯 | [P1157](0010_Backtracking_P1157.cpp)、[P1706](0010_Backtracking_P1706.cpp)、[练习 09](0010_Hermite_Luogu09.cpp) |
+| [0010](https://blog.elysia2233.de5.net/study/lessons/0010-recursion.html) | 递归与回溯 | [P1157](0010_Backtracking_P1157.cpp)、[P1706](0010_Backtracking_P1706.cpp)、[B2146 · Hermite 多项式](0010_Hermite_B2146.cpp) |
 | [0011](https://blog.elysia2233.de5.net/study/lessons/0011-stack-queue-pq.html) | 栈与括号匹配 | [P1739](0011_Stack_P1739.cpp) |
-| [0012](https://blog.elysia2233.de5.net/study/lessons/0012-complexity.html) | 记忆化与组合枚举 | [练习 10](0012_Memoization_Luogu10.cpp)、[练习 11](0012_PrimeSum_Luogu11.cpp) |
+| [0012](https://blog.elysia2233.de5.net/study/lessons/0012-complexity.html) | 记忆化与组合枚举 | [P1028 · 数的计算](0012_Memoization_P1028.cpp)、[P1036 · 选数](0012_PrimeSum_P1036.cpp) |
 
 ### 数据结构与算法 · 56 份
 
@@ -45,7 +47,7 @@
 | [0415](https://blog.elysia2233.de5.net/study/lessons/0415-prefix-diff-monotonic-stack.html) | 前缀和、差分与单调栈 | [P2367](0415_DifferenceArray_P2367.cpp)、[P3131](0415_PrefixSum_P3131.cpp)、[P3406](0415_DifferenceArray_P3406.cpp)、[P5788](0415_MonotonicStack_P5788.cpp) |
 | [0416](https://blog.elysia2233.de5.net/study/lessons/0416-hash-table.html) | 哈希表 | [P1102](0416_HashTable_P1102.cpp)、[P1918](0416_HashTable_P1918.cpp)、[P3613](0416_HashTable_P3613.cpp) |
 | [0417](https://blog.elysia2233.de5.net/study/lessons/0417-kmp.html) | KMP 字符串匹配 | [P3375](0417_KMP_P3375.cpp) |
-| [0418](https://blog.elysia2233.de5.net/study/lessons/0418-greedy.html) | 贪心 | [P1095](0418_Greedy_P1095.cpp)、[P1223](0418_Greedy_P1223.cpp)、[P2676](0418_Greedy_P2676.cpp)、[P4995 · 跳跳！](0418_Greedy_P4995.cpp) |
+| [0418](https://blog.elysia2233.de5.net/study/lessons/0418-greedy.html) | 贪心 | [P1095 · 贪心与 DP](0418_GreedyDP_P1095.cpp)、[P1223](0418_Greedy_P1223.cpp)、[P2676](0418_Greedy_P2676.cpp)、[P4995 · 跳跳！](0418_Greedy_P4995.cpp) |
 | [0419](https://blog.elysia2233.de5.net/study/lessons/0419-dp-linear.html) | 线性 DP 与 LIS | [P1020](0419_LIS_P1020.cpp)、[P1115](0419_LinearDP_P1115.cpp)、[P1216](0419_LinearDP_P1216.cpp)、[P1439](0419_LIS_P1439.cpp) |
 | [0420](https://blog.elysia2233.de5.net/study/lessons/0420-knapsack.html) | 背包 DP | [P1048](0420_Knapsack_P1048.cpp)、[P1049](0420_Knapsack_P1049.cpp)、[P1164](0420_Knapsack_P1164.cpp)、[P1507](0420_Knapsack_P1507.cpp)、[P1616](0420_Knapsack_P1616.cpp)、[P2347](0420_Knapsack_P2347.cpp) |
 | [0421](https://blog.elysia2233.de5.net/study/lessons/0421-interval-tree-dp.html) | 区间 DP 与树形 DP | [P1352](0421_TreeDP_P1352.cpp)、[P1880](0421_IntervalDP_P1880.cpp) |
@@ -67,12 +69,12 @@
 
 ### 保留原名的 4 份源码
 
-| 源码 | 状态 | 复习要点 |
-|---|---|---|
-| [P1020_TLE.cpp](P1020_TLE.cpp) | 超时版本 | 对照 [LIS 二分写法](0419_LIS_P1020.cpp) 比较复杂度。 |
-| [P1160_1.cpp](P1160_1.cpp) | 指针版超时 | 对照 [数组模拟链表](0403_LinkedList_P1160_2.cpp) 看如何定位节点。 |
-| [P1182.cpp](P1182.cpp) | 待修 | `check` 里的累加器 `x` 使用 `int`，大数据下可能溢出。 |
-| [P2249.cpp](P2249.cpp) | 待修 | 只有一个元素且查找失败时，递归区间不再缩小。 |
+| 笔记 | 源码 | 状态 | 复习要点 |
+|---|---|---|---|
+| [0419](https://blog.elysia2233.de5.net/study/lessons/0419-dp-linear.html) | [P1020_TLE.cpp](P1020_TLE.cpp) | 超时版本 | 对照 [LIS 二分写法](0419_LIS_P1020.cpp) 比较复杂度。 |
+| [0403](https://blog.elysia2233.de5.net/study/lessons/0403-linked-list-advanced.html) | [P1160_1.cpp](P1160_1.cpp) | 指针版超时 | 对照 [数组模拟链表](0403_LinkedList_P1160_2.cpp) 看如何定位节点。 |
+| [0414](https://blog.elysia2233.de5.net/study/lessons/0414-binary-search.html) | [P1182.cpp](P1182.cpp) | 待修 | `check` 里的累加器 `x` 使用 `int`，大数据下可能溢出。 |
+| [0414](https://blog.elysia2233.de5.net/study/lessons/0414-binary-search.html) | [P2249.cpp](P2249.cpp) | 待修 | 只有一个元素且查找失败时，递归区间不再缩小。 |
 
 ## 本地编译
 
@@ -94,5 +96,6 @@ g++ -O2 -std=c++17 -Wall -Wextra "-Wl,--stack,268435456" 0408_DFS_P1605.cpp -o P
 
 ## 维护记录
 
+- [B2092 开关灯](https://www.luogu.com.cn/problem/B2092) 有边界问题。输入 `9` 时，应输出 `1 4 9`，当前程序输出 `1 4`。
 - P3371 和 P3366 的循环边界仍有符号类型比较警告。P3371 已启用快速输入，P4779 可补充快速输入。
 - 新题按题号和算法写提交信息，文档与源码分开提交。追溯改名前的历史可用 `git log --follow -- 0411_Dijkstra_P4779.cpp`。

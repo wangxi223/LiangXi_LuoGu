@@ -2,7 +2,7 @@
 
 按自学笔记的课号整理 C++17 练习。**102 份源码，97 道题**（91 道 P 题、6 道 B 题）。同题的多种写法只计一道，统计包含超时和待修版本。
 
-[自学笔记](https://blog.elysia2233.de5.net/study/) · [刷题清单](https://blog.elysia2233.de5.net/study/reference/problem-list.html) · [算法速查](https://blog.elysia2233.de5.net/study/reference/algorithms-summary.html) · [Git 工作流](docs/git-workflow.md)
+[自学笔记](https://blog.elysia2233.de5.net/study/) · [刷题清单](https://blog.elysia2233.de5.net/study/reference/problem-list.html) · [算法速查](https://blog.elysia2233.de5.net/study/reference/algorithms-summary.html) · [文件名英中对照表](docs/filename-glossary.md) · [Git 工作流](docs/git-workflow.md)
 
 ## 怎么找题
 
